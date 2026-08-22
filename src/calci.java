@@ -1,5 +1,5 @@
 import java.util.Scanner;
-
+// GitHUB Demonstration
 public class calci {
 	public static void addition() {
 		Scanner sc = new Scanner(System.in);
