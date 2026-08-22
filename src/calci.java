@@ -1,5 +1,6 @@
 import java.util.Scanner;
 // GitHUB updated comment
+//Git HuB Another comment
 
 public class calci {
 	public static void addition() {
